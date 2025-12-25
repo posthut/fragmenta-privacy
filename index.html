@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fragmenta - Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .language-selector {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .lang-btn {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border: 2px solid white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+        
+        .lang-btn:hover {
+            background: white;
+            color: #667eea;
+        }
+        
+        .lang-btn.active {
+            background: white;
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .lang-content {
+            display: none;
+        }
+        
+        .lang-content.active {
+            display: block;
+            animation: fadeIn 0.3s;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .update-date {
+            color: #7f8c8d;
+            font-style: italic;
+            margin-bottom: 20px;
+            font-size: 0.9em;
+        }
+        
+        h2 {
+            color: #667eea;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            border-left: 4px solid #667eea;
+            padding-left: 15px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        ul li {
+            margin-bottom: 10px;
+        }
+        
+        .intro {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            margin-bottom: 30px;
+        }
+        
+        a {
+            color: #667eea;
+            text-decoration: none;
+            word-break: break-all;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9em;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            .content {
+                padding: 20px;
+            }
+            .lang-btn {
+                padding: 6px 15px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🧩 Fragmenta</h1>
+            <p id="headerSubtitle">Privacy Policy</p>
+            <div class="language-selector">
+                <button class="lang-btn active" onclick="switchLanguage('en')">English</button>
+                <button class="lang-btn" onclick="switchLanguage('ru')">Русский</button>
+                <button class="lang-btn" onclick="switchLanguage('kk')">Қазақша</button>
+            </div>
+        </div>
+        
+        <div class="content">
+            <!-- ENGLISH VERSION -->
+            <div id="lang-en" class="lang-content active">
+                <p class="update-date">This Privacy Policy becomes effective upon acceptance by the user.</p>
+                
+                <div class="intro">
+                    <p><strong>This Privacy Policy describes how this mobile puzzle game application ("we", "us", or "our") collects, uses, and protects your information when you use our service.</strong></p>
+                </div>
+                
+                <h2>1. Information We Collect</h2>
+                <p>We collect the following types of information:</p>
+                <ul>
+                    <li><strong>Game Progress Data:</strong> Your puzzle completion statistics, levels, achievements, and game settings</li>
+                    <li><strong>Technical Data:</strong> Device type, operating system version, app version, and a unique device identifier (UUID) generated by the application on first launch</li>
+                    <li><strong>Analytics Data:</strong> App usage patterns, feature interactions, game session duration, and crash reports</li>
+                    <li><strong>User Monitoring Number:</strong> A unique identifier generated by the application from your device ID for identification purposes (format: USER-ABC-123-DEF-456)</li>
+                    <li><strong>Custom Puzzle Images:</strong> Images you select for creating custom puzzles are stored locally on your device and are not transmitted to our servers or third-party services</li>
+                    <li><strong>Game Images:</strong> Puzzle images that you can download after completion may be used for personal, non-commercial purposes, including sharing in media reviews or app discussions</li>
+                </ul>
+                
+                <h2>2. Information We DO NOT Collect</h2>
+                <p>We respect your privacy and DO NOT collect:</p>
+                <ul>
+                    <li>Personal identification information (name, email, phone number)</li>
+                    <li>Location data or GPS coordinates</li>
+                    <li>Contacts, photos, or other media from your device</li>
+                    <li>Payment or financial information</li>
+                    <li>Any data from other apps on your device</li>
+                </ul>
+                
+                <h2>3. How We Use Your Information</h2>
+                <p>We use collected information for:</p>
+                <ul>
+                    <li>Providing and improving game functionality</li>
+                    <li>Fixing bugs and technical issues</li>
+                    <li>Understanding how features are used to improve user experience</li>
+                    <li>Analyzing app stability and performance</li>
+                </ul>
+                
+                <h2>4. Data Storage and Security</h2>
+                <ul>
+                    <li>All data is stored locally on your device</li>
+                    <li>Analytics data is sent to Yandex AppMetrica (Russia) and Firebase (Google, USA)</li>
+                    <li>All identifiers (UUID and monitoring number) are generated by the application and do not contain personal information</li>
+                    <li>Data is anonymized and cannot be linked to your personal identity</li>
+                    <li>We implement industry-standard security measures</li>
+                    <li>Data retention periods are determined by third-party analytics services (Yandex AppMetrica and Firebase) according to their respective privacy policies</li>
+                </ul>
+                
+                <h2>5. Third-Party Services</h2>
+                <p>We use the following third-party services:</p>
+                <ul>
+                    <li><strong>Yandex AppMetrica:</strong> Analytics and crash reporting<br>
+                        Privacy Policy: <a href="https://yandex.com/legal/confidential/" target="_blank">https://yandex.com/legal/confidential/</a></li>
+                    <li><strong>Firebase (Google):</strong> Analytics and crash reporting<br>
+                        Privacy Policy: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+                </ul>
+                <p>These services may collect data as described in their privacy policies.</p>
+                <p>The application reserves the right to integrate advertising services, subscription systems, and in-app purchases. Third-party advertising networks may collect data according to their privacy policies. Payment processing is handled by platform services (Google Play, App Store) and is subject to their respective privacy policies.</p>
+                
+                <h2>6. Your Rights (GDPR Compliance)</h2>
+                <p>You have the following rights:</p>
+                <ul>
+                    <li><strong>Right to Access:</strong> View your User Monitoring Number in Settings</li>
+                    <li><strong>Right to Withdraw Consent:</strong> Disable analytics in Settings at any time</li>
+                    <li><strong>Right to Data Deletion:</strong> Use "Clean Database" to delete all local and remote data</li>
+                    <li><strong>Right to Data Portability:</strong> Not applicable (game data is device-specific)</li>
+                </ul>
+                
+                <h2>7. Changes to This Policy</h2>
+                <p>We may update this Privacy Policy from time to time. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+            </div>
+            
+            <!-- RUSSIAN VERSION -->
+            <div id="lang-ru" class="lang-content">
+                <p class="update-date">Данная Политика конфиденциальности вступает в силу после принятия пользователем.</p>
+                
+                <div class="intro">
+                    <p><strong>Данная Политика конфиденциальности описывает, как это мобильное игровое приложение-головоломка ("мы" или "наше приложение") собирает, использует и защищает вашу информацию при использовании нашего сервиса.</strong></p>
+                </div>
+                
+                <h2>1. Информация, которую мы собираем</h2>
+                <p>Мы собираем следующие типы информации:</p>
+                <ul>
+                    <li><strong>Игровой прогресс:</strong> Статистика прохождения пазлов, уровни, достижения и настройки игры</li>
+                    <li><strong>Технические данные:</strong> Тип устройства, версия операционной системы, версия приложения и уникальный идентификатор устройства (UUID), сгенерированный приложением при первом запуске</li>
+                    <li><strong>Аналитические данные:</strong> Паттерны использования приложения, взаимодействие с функциями, длительность игровых сессий и отчеты о сбоях</li>
+                    <li><strong>Мониторинговый номер пользователя:</strong> Уникальный идентификатор, сгенерированный приложением из ID устройства для целей идентификации (формат: USER-ABC-123-DEF-456)</li>
+                    <li><strong>Изображения кастомных пазлов:</strong> Изображения, которые вы выбираете для создания кастомных пазлов, хранятся локально на вашем устройстве и не передаются на наши серверы или сторонним сервисам</li>
+                    <li><strong>Изображения игры:</strong> Изображения пазлов, которые вы можете скачать после прохождения, можно использовать в личных, некоммерческих целях, включая упоминание в обзорах приложения или обсуждениях в медиа</li>
+                </ul>
+                
+                <h2>2. Информация, которую мы НЕ собираем</h2>
+                <p>Мы уважаем вашу конфиденциальность и НЕ собираем:</p>
+                <ul>
+                    <li>Личную идентификационную информацию (имя, email, номер телефона)</li>
+                    <li>Данные о местоположении или GPS-координаты</li>
+                    <li>Контакты, фотографии или другие медиафайлы с вашего устройства</li>
+                    <li>Платежную или финансовую информацию</li>
+                    <li>Любые данные из других приложений на вашем устройстве</li>
+                </ul>
+                
+                <h2>3. Как мы используем вашу информацию</h2>
+                <p>Мы используем собранную информацию для:</p>
+                <ul>
+                    <li>Обеспечения и улучшения функциональности игры</li>
+                    <li>Исправления ошибок и технических проблем</li>
+                    <li>Понимания того, как используются функции для улучшения пользовательского опыта</li>
+                    <li>Анализа стабильности и производительности приложения</li>
+                </ul>
+                
+                <h2>4. Хранение и безопасность данных</h2>
+                <ul>
+                    <li>Все данные хранятся локально на вашем устройстве</li>
+                    <li>Аналитические данные отправляются в Yandex AppMetrica (Россия) и Firebase (Google, США)</li>
+                    <li>Все идентификаторы (UUID и мониторинговый номер) генерируются приложением и не содержат личной информации</li>
+                    <li>Данные обезличены и не могут быть связаны с вашей личностью</li>
+                    <li>Мы применяем стандартные отраслевые меры безопасности</li>
+                    <li>Сроки хранения данных определяются сторонними сервисами аналитики (Yandex AppMetrica и Firebase) в соответствии с их политиками конфиденциальности</li>
+                </ul>
+                
+                <h2>5. Сторонние сервисы</h2>
+                <p>Мы используем следующие сторонние сервисы:</p>
+                <ul>
+                    <li><strong>Yandex AppMetrica:</strong> Аналитика и отчеты о сбоях<br>
+                        Политика конфиденциальности: <a href="https://yandex.ru/legal/confidential/" target="_blank">https://yandex.ru/legal/confidential/</a></li>
+                    <li><strong>Firebase (Google):</strong> Аналитика и отчеты о сбоях<br>
+                        Политика конфиденциальности: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+                </ul>
+                <p>Эти сервисы могут собирать данные в соответствии со своими политиками конфиденциальности.</p>
+                <p>Приложение оставляет за собой право интегрировать рекламные сервисы, системы подписок и внутриигровые покупки. Сторонние рекламные сети могут собирать данные в соответствии со своими политиками конфиденциальности. Обработка платежей осуществляется платформенными сервисами (Google Play, App Store) и регулируется их соответствующими политиками конфиденциальности.</p>
+                
+                <h2>6. Ваши права (соответствие GDPR)</h2>
+                <p>У вас есть следующие права:</p>
+                <ul>
+                    <li><strong>Право на доступ:</strong> Просмотр вашего мониторингового номера в Настройках</li>
+                    <li><strong>Право отозвать согласие:</strong> Отключение аналитики в Настройках в любое время</li>
+                    <li><strong>Право на удаление данных:</strong> Использование "Очистить базу данных" для удаления всех локальных и удаленных данных</li>
+                    <li><strong>Право на переносимость данных:</strong> Не применимо (игровые данные привязаны к устройству)</li>
+                </ul>
+                
+                <h2>7. Изменения в этой политике</h2>
+                <p>Мы можем обновлять эту Политику конфиденциальности время от времени. Продолжение использования приложения после изменений означает принятие обновленной политики.</p>
+            </div>
+            
+            <!-- KAZAKH VERSION -->
+            <div id="lang-kk" class="lang-content">
+                <p class="update-date">Бұл Құпиялылық саясаты пайдаланушы қабылдағаннан кейін күшіне енеді.</p>
+                
+                <div class="intro">
+                    <p><strong>Бұл Құпиялылық саясаты мобильді пазл ойын қосымшасы ("біз" немесе "біздің қосымша") сіздің қызметімізді пайдаланған кезде ақпаратыңызды қалай жинайтынын, пайдаланатынын және қорғайтынын сипаттайды.</strong></p>
+                </div>
+                
+                <h2>1. Біз жинайтын ақпарат</h2>
+                <p>Біз келесі ақпарат түрлерін жинаймыз:</p>
+                <ul>
+                    <li><strong>Ойын прогрессі:</strong> Пазлдарды өту статистикасы, деңгейлер, жетістіктер және ойын параметрлері</li>
+                    <li><strong>Техникалық деректер:</strong> Құрылғы түрі, операциялық жүйе нұсқасы, қосымша нұсқасы және бірінші іске қосу кезінде қосымша жасаған бірегей құрылғы идентификаторы (UUID)</li>
+                    <li><strong>Аналитикалық деректер:</strong> Қосымшаны пайдалану үлгілері, функциялармен өзара әрекеттесу, ойын сеанстарының ұзақтығы және қателер туралы есептер</li>
+                    <li><strong>Пайдаланушы мониторинг нөмірі:</strong> Сәйкестендіру мақсаттары үшін қосымша құрылғы идентификаторынан жасаған бірегей идентификатор (форматы: USER-ABC-123-DEF-456)</li>
+                    <li><strong>Теңшелетін пазл кескіндері:</strong> Теңшелетін пазлдар жасау үшін таңдаған кескіндеріңіз құрылғыңызда жергілікті сақталады және біздің серверлерге немесе үшінші тарап қызметтеріне жіберілмейді</li>
+                    <li><strong>Ойын кескіндері:</strong> Аяқтағаннан кейін жүктеп алуға болатын пазл кескіндерін жеке, коммерциялық емес мақсаттарда, соның ішінде медиа шолуларында немесе қосымша талқылауларында пайдалануға болады</li>
+                </ul>
+                
+                <h2>2. Біз ЖИНАМАЙТЫН ақпарат</h2>
+                <p>Біз сіздің құпиялылығыңызды құрметтейміз және мыналарды ЖИНАМАЙМЫЗ:</p>
+                <ul>
+                    <li>Жеке сәйкестендіру ақпараты (аты, email, телефон нөмірі)</li>
+                    <li>Орналасу деректері немесе GPS координаттары</li>
+                    <li>Құрылғыңыздағы контактілер, фотосуреттер немесе басқа медиа</li>
+                    <li>Төлем немесе қаржылық ақпарат</li>
+                    <li>Құрылғыңыздағы басқа қосымшалардан кез келген деректер</li>
+                </ul>
+                
+                <h2>3. Ақпаратты қалай пайдаланамыз</h2>
+                <p>Біз жиналған ақпаратты мыналар үшін пайдаланамыз:</p>
+                <ul>
+                    <li>Ойын функционалдығын қамтамасыз ету және жақсарту</li>
+                    <li>Қателерді және техникалық мәселелерді түзету</li>
+                    <li>Пайдаланушы тәжірибесін жақсарту үшін функциялардың қалай пайдаланылатынын түсіну</li>
+                    <li>Қосымша тұрақтылығы мен өнімділігін талдау</li>
+                </ul>
+                
+                <h2>4. Деректерді сақтау және қауіпсіздік</h2>
+                <ul>
+                    <li>Барлық деректер құрылғыңызда жергілікті сақталады</li>
+                    <li>Аналитикалық деректер Yandex AppMetrica (Ресей) және Firebase (Google, АҚШ) жіберіледі</li>
+                    <li>Барлық идентификаторлар (UUID және мониторинг нөмірі) қосымша арқылы жасалады және жеке ақпаратты қамтымайды</li>
+                    <li>Деректер анонимдендірілген және сіздің жеке басыңызбен байланыстыруға болмайды</li>
+                    <li>Біз салалық стандартты қауіпсіздік шараларын қолданамыз</li>
+                    <li>Деректерді сақтау мерзімдерін үшінші тарап аналитикалық қызметтері (Yandex AppMetrica және Firebase) өздерінің құпиялылық саясаттарына сәйкес анықтайды</li>
+                </ul>
+                
+                <h2>5. Үшінші тарап қызметтері</h2>
+                <p>Біз келесі үшінші тарап қызметтерін пайдаланамыз:</p>
+                <ul>
+                    <li><strong>Yandex AppMetrica:</strong> Аналитика және қателер туралы есептер<br>
+                        Құпиялылық саясаты: <a href="https://yandex.com/legal/confidential/" target="_blank">https://yandex.com/legal/confidential/</a></li>
+                    <li><strong>Firebase (Google):</strong> Аналитика және қателер туралы есептер<br>
+                        Құпиялылық саясаты: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+                </ul>
+                <p>Бұл қызметтер өздерінің құпиялылық саясаттарында сипатталғандай деректерді жинауы мүмкін.</p>
+                <p>Қосымша жарнамалық қызметтерді, жазылым жүйелерін және қосымшадағы сатып алуларды біріктіру құқығын өзіне қалдырады. Үшінші тарап жарнамалық желілері өздерінің құпиялылық саясаттарына сәйкес деректерді жинауы мүмкін. Төлемдерді өңдеуді платформалық қызметтер (Google Play, App Store) жүзеге асырады және олардың тиісті құпиялылық саясаттарына бағынады.</p>
+                
+                <h2>6. Сіздің құқықтарыңыз (GDPR сәйкестігі)</h2>
+                <p>Сізде келесі құқықтар бар:</p>
+                <ul>
+                    <li><strong>Қол жеткізу құқығы:</strong> Баптауларда мониторинг нөміріңізді көру</li>
+                    <li><strong>Келісімді қайтарып алу құқығы:</strong> Кез келген уақытта Баптауларда аналитиканы өшіру</li>
+                    <li><strong>Деректерді жою құқығы:</strong> Барлық жергілікті және қашықтағы деректерді жою үшін "Дерекқорды тазалау" пайдалану</li>
+                    <li><strong>Деректердің портативтілігі құқығы:</strong> Қолданылмайды (ойын деректері құрылғыға тәуелді)</li>
+                </ul>
+                
+                <h2>7. Осы саясаттағы өзгерістер</h2>
+                <p>Біз осы Құпиялылық саясатын уақыт өте келе жаңартуымыз мүмкін. Өзгерістерден кейін қосымшаны пайдалануды жалғастыру жаңартылған саясатты қабылдау дегенді білдіреді.</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p><strong>Contact:</strong> <a href="https://github.com/posthut" target="_blank">github.com/posthut</a></p>
+            <p style="margin-top: 10px;">© 2025 Fragmenta. All rights reserved.</p>
+        </div>
+    </div>
+    
+    <script>
+        const headerSubtitles = {
+            'en': 'Privacy Policy',
+            'ru': 'Политика конфиденциальности',
+            'kk': 'Құпиялылық саясаты'
+        };
+        
+        function switchLanguage(lang) {
+            // Hide all language contents
+            document.querySelectorAll('.lang-content').forEach(el => {
+                el.classList.remove('active');
+            });
+            
+            // Show selected language content
+            document.getElementById('lang-' + lang).classList.add('active');
+            
+            // Update header subtitle
+            document.getElementById('headerSubtitle').textContent = headerSubtitles[lang];
+            
+            // Update button states
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
